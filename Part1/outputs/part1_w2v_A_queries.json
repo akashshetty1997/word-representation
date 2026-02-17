@@ -1,0 +1,51 @@
+{
+  "config": {
+    "name": "A",
+    "window": 3,
+    "vector_size": 50,
+    "negative": 3
+  },
+  "most_similar_imagination": [
+    [
+      "creativity",
+      0.8023329377174377
+    ],
+    [
+      "imaginative",
+      0.7884030342102051
+    ],
+    [
+      "imaginations",
+      0.7821687459945679
+    ],
+    [
+      "figment",
+      0.7772413492202759
+    ],
+    [
+      "fantasy",
+      0.7314452528953552
+    ],
+    [
+      "creative",
+      0.7304434776306152
+    ],
+    [
+      "aspiration",
+      0.7115374207496643
+    ],
+    [
+      "mind",
+      0.7108409404754639
+    ],
+    [
+      "figments",
+      0.6972354650497437
+    ],
+    [
+      "overactive",
+      0.6880741715431213
+    ]
+  ],
+  "similarity_fear_knowledge": 0.5168905258178711
+}

@@ -1,0 +1,4 @@
+embedding,group,correct,answered,accuracy
+fasttext-wiki-news-subwords-300,profession-workplace,1,3,0.333333
+fasttext-wiki-news-subwords-300,animal-sound,0,3,0.000000
+fasttext-wiki-news-subwords-300,_overall_,1,6,0.166667

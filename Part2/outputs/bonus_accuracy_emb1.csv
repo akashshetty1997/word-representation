@@ -1,0 +1,4 @@
+embedding,group,correct,answered,accuracy
+glove-wiki-gigaword-300,profession-workplace,2,3,0.666667
+glove-wiki-gigaword-300,animal-sound,0,3,0.000000
+glove-wiki-gigaword-300,_overall_,2,6,0.333333

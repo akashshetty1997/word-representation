@@ -1,0 +1,10 @@
+embedding,group,correct,answered,accuracy
+fasttext-wiki-news-subwords-300,capital-world,4246,4524,0.938550
+fasttext-wiki-news-subwords-300,currency,274,866,0.316397
+fasttext-wiki-news-subwords-300,city-in-state,1900,2467,0.770166
+fasttext-wiki-news-subwords-300,family,426,506,0.841897
+fasttext-wiki-news-subwords-300,gram1-adjective-to-adverb,538,992,0.542339
+fasttext-wiki-news-subwords-300,gram2-opposite,469,812,0.577586
+fasttext-wiki-news-subwords-300,gram3-comparative,1285,1332,0.964715
+fasttext-wiki-news-subwords-300,gram6-nationality-adjective,1476,1599,0.923077
+fasttext-wiki-news-subwords-300,_overall_,10614,13098,0.810353

@@ -1,0 +1,8 @@
+: profession-workplace
+doctor hospital teacher school
+doctor hospital chef restaurant
+doctor hospital pilot airport
+: animal-sound
+dog bark cat meow
+dog bark cow moo
+dog bark lion roar

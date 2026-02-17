@@ -1,0 +1,10 @@
+embedding,group,correct,answered,accuracy
+glove-wiki-gigaword-300,capital-world,4342,4524,0.959770
+glove-wiki-gigaword-300,currency,140,866,0.161663
+glove-wiki-gigaword-300,city-in-state,1491,2467,0.604378
+glove-wiki-gigaword-300,family,444,506,0.877470
+glove-wiki-gigaword-300,gram1-adjective-to-adverb,223,992,0.224798
+glove-wiki-gigaword-300,gram2-opposite,218,812,0.268473
+glove-wiki-gigaword-300,gram3-comparative,1162,1332,0.872372
+glove-wiki-gigaword-300,gram6-nationality-adjective,1480,1599,0.925578
+glove-wiki-gigaword-300,_overall_,9500,13098,0.725302
